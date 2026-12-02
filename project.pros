@@ -636,8 +636,8 @@
     },
     "upload_options": {
       "description": "9181P Code for 2026-2027.",
-      "icon": "clawbot",
-      "slot": 7
+      "icon": "alien",
+      "slot": 1
     },
     "use_early_access": false
   }
